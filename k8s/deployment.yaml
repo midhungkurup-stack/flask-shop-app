@@ -16,6 +16,6 @@ spec:
     spec:
       containers:
         - name: flask-shop-app
-          image: midhungkurup/flask-shop-app:3
+          image: midhungkurup/flask-shop-app:4
           ports:
             - containerPort: 6005
