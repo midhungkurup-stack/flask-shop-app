@@ -29,7 +29,7 @@ HTML_TEMPLATE = """
 </head>
 <body>
     <div class="header">
-        <h1>🛒 TechStore Mini Shop</h1>
+        <h1>🛒 TechStore Mini Shop (v2 - GitOps Live)</h1>
         <p>Deployed via GitHub Actions + SonarQube + Trivy + Argo CD</p>
     </div>
     <div class="container">
